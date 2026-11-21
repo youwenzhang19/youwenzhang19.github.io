@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-11-11T13:16:58.489Z",
+  "builtAt": "2026-11-21T19:10:27.302Z",
   "weekBoundary": "Friday 14:00 America/New_York (EDT=UTC-4 → Fri 18:00 UTC / Sat 02:00 Asia/Shanghai; EST=UTC-5 → Fri 19:00 UTC / Sat 03:00 Asia/Shanghai)",
-  "paperCount": 1551,
-  "weekCount": 762,
-  "weekRange": "02/21/1992 → 11/13/2026",
+  "paperCount": 1573,
+  "weekCount": 765,
+  "weekRange": "02/21/1992 → 11/20/2026",
   "authors": [
     {
       "name": "Dong Lai",
@@ -55,10 +55,10 @@
       "filter": null
     },
     {
-      "name": "Xiuming Huang",
+      "name": "Xiumin Huang",
       "shortName": "X.Huang",
       "field": "astrophysics",
-      "query": "Xiuming Huang",
+      "query": "Xiumin Huang",
       "filter": null
     },
     {
@@ -183,8 +183,145 @@
   ],
   "weeks": [
     {
+      "label": "11/20/2026",
+      "papers": [
+        {
+          "title": "The Atmospheric Circulation of Cloudy Hot and Ultra-hot Jupiters: the Need for Dissipation of Large-scale Flows to Reduce the Nightside Brightness Temperatures of Ultra-hot Jupiters",
+          "absUrl": "https://arxiv.org/abs/2611.25803",
+          "arxivId": "2611.25803",
+          "published": "2026-11-19T09:26:08Z",
+          "matchedWatchAuthors": [
+            "Xianyu Tan"
+          ],
+          "matchedShortNames": [
+            "X.Tan"
+          ]
+        },
+        {
+          "title": "Near Resonance, Less Ordered: Radius and Mass Ordering in Compact Multi-planet Systems",
+          "absUrl": "https://arxiv.org/abs/2611.23217",
+          "arxivId": "2611.23217",
+          "published": "2026-11-17T18:56:45Z",
+          "matchedWatchAuthors": [
+            "Cristobal Petrovich"
+          ],
+          "matchedShortNames": [
+            "C.Petrovich"
+          ]
+        },
+        {
+          "title": "Temporal polarization properties of accretion flows into supermassive black holes: INSANE as an alternative",
+          "absUrl": "https://arxiv.org/abs/2611.22707",
+          "arxivId": "2611.22707",
+          "published": "2026-11-17T12:50:05Z",
+          "matchedWatchAuthors": [
+            "Yosuke Mizuno"
+          ],
+          "matchedShortNames": [
+            "Y.Mizuno"
+          ]
+        },
+        {
+          "title": "Relativistic tidal excitation of g- and i-modes in neutron star binaries",
+          "absUrl": "https://arxiv.org/abs/2611.22417",
+          "arxivId": "2611.22417",
+          "published": "2026-11-17T08:54:27Z",
+          "matchedWatchAuthors": [
+            "Zhen Pan"
+          ],
+          "matchedShortNames": [
+            "Z.Pan"
+          ]
+        },
+        {
+          "title": "Impact of the Initial Lorentz Factor on Kinetic Instabilities, Magnetic-Field Evolution, and Particle Acceleration in Relativistic Jets",
+          "absUrl": "https://arxiv.org/abs/2611.21109",
+          "arxivId": "2611.21109",
+          "published": "2026-11-16T13:58:01Z",
+          "matchedWatchAuthors": [
+            "Yosuke Mizuno"
+          ],
+          "matchedShortNames": [
+            "Y.Mizuno"
+          ]
+        },
+        {
+          "title": "Magnetic Power in Binaries: From Coalescing Binary Neutron Stars to Close-in Exoplanetary Systems",
+          "absUrl": "https://arxiv.org/abs/2611.20654",
+          "arxivId": "2611.20654",
+          "published": "2026-11-16T07:10:38Z",
+          "matchedWatchAuthors": [
+            "Dong Lai"
+          ],
+          "matchedShortNames": [
+            "D.Lai"
+          ]
+        },
+        {
+          "title": "TOI-2665 b: A Highly Irradiated Giant in the Hot Neptune Desert",
+          "absUrl": "https://arxiv.org/abs/2611.19724",
+          "arxivId": "2611.19724",
+          "published": "2026-11-15T02:12:51Z",
+          "matchedWatchAuthors": [
+            "Fabo Feng"
+          ],
+          "matchedShortNames": [
+            "F.Feng"
+          ]
+        }
+      ]
+    },
+    {
       "label": "11/13/2026",
       "papers": [
+        {
+          "title": "Symbolic Regression Fitting for Roche Lobe Radius",
+          "absUrl": "https://arxiv.org/abs/2611.17997",
+          "arxivId": "2611.17997",
+          "published": "2026-11-13T10:24:12Z",
+          "matchedWatchAuthors": [
+            "Cong Yu"
+          ],
+          "matchedShortNames": [
+            "C.Yu"
+          ]
+        },
+        {
+          "title": "Magellan PFS Discovery of a Cold Gas Giant Exoplanet Likely Formed by a Gas Disk Gravitational Instability",
+          "absUrl": "https://arxiv.org/abs/2611.16032",
+          "arxivId": "2611.16032",
+          "published": "2026-11-11T21:38:03Z",
+          "matchedWatchAuthors": [
+            "Fabo Feng"
+          ],
+          "matchedShortNames": [
+            "F.Feng"
+          ]
+        },
+        {
+          "title": "Discovery of a likely supermassive neutron star in a remarkably wide binary",
+          "absUrl": "https://arxiv.org/abs/2611.14998",
+          "arxivId": "2611.14998",
+          "published": "2026-11-11T03:56:13Z",
+          "matchedWatchAuthors": [
+            "Fabo Feng"
+          ],
+          "matchedShortNames": [
+            "F.Feng"
+          ]
+        },
+        {
+          "title": "Dwarfs of Fire and Ice: UV-Irradiation-Driven Thermal Inversion, Disequilibrium Chemistry, and a Cloud-Free Atmosphere in a Strongly Irradiated Brown Dwarf Probed by JWST/NIRSpec Phase-Resolved Spectroscopy",
+          "absUrl": "https://arxiv.org/abs/2611.14703",
+          "arxivId": "2611.14703",
+          "published": "2026-11-10T20:10:27Z",
+          "matchedWatchAuthors": [
+            "Xianyu Tan"
+          ],
+          "matchedShortNames": [
+            "X.Tan"
+          ]
+        },
         {
           "title": "Breaking the Chain: The Dynamical History of the Barnard's Star Planetary System",
           "absUrl": "https://arxiv.org/abs/2611.13771",
@@ -726,10 +863,12 @@
           "published": "2026-09-01T15:12:25Z",
           "matchedWatchAuthors": [
             "Dong Lai",
+            "Xiumin Huang",
             "Fabo Feng"
           ],
           "matchedShortNames": [
             "D.Lai",
+            "X.Huang",
             "F.Feng"
           ]
         },
@@ -755,6 +894,18 @@
           ],
           "matchedShortNames": [
             "E.Lee"
+          ]
+        },
+        {
+          "title": "Dynamical Mass Demography of Single S-type Planets Shaped by Stellar Companions",
+          "absUrl": "https://arxiv.org/abs/2608.29140",
+          "arxivId": "2608.29140",
+          "published": "2026-08-29T08:30:38Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
           ]
         }
       ]
@@ -1724,10 +1875,12 @@
           "arxivId": "2604.18252",
           "published": "2026-04-20T13:28:47Z",
           "matchedWatchAuthors": [
-            "Dong Lai"
+            "Dong Lai",
+            "Xiumin Huang"
           ],
           "matchedShortNames": [
-            "D.Lai"
+            "D.Lai",
+            "X.Huang"
           ]
         },
         {
@@ -1839,6 +1992,18 @@
           ],
           "matchedShortNames": [
             "X.Tan"
+          ]
+        },
+        {
+          "title": "Closeby Habitable Exoplanet Survey (CHES). V. Planetary Parameters Derived from Angular Separation Variations",
+          "absUrl": "https://arxiv.org/abs/2603.27603",
+          "arxivId": "2603.27603",
+          "published": "2026-03-29T09:52:47Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
           ]
         },
         {
@@ -2850,10 +3015,12 @@
           "arxivId": "2511.04146",
           "published": "2025-11-06T07:50:51Z",
           "matchedWatchAuthors": [
-            "Dong Lai"
+            "Dong Lai",
+            "Xiumin Huang"
           ],
           "matchedShortNames": [
-            "D.Lai"
+            "D.Lai",
+            "X.Huang"
           ]
         },
         {
@@ -3319,10 +3486,12 @@
           "arxivId": "2508.18239",
           "published": "2025-08-25T17:28:29Z",
           "matchedWatchAuthors": [
-            "Dong Lai"
+            "Dong Lai",
+            "Xiumin Huang"
           ],
           "matchedShortNames": [
-            "D.Lai"
+            "D.Lai",
+            "X.Huang"
           ]
         }
       ]
@@ -3984,6 +4153,18 @@
           ]
         },
         {
+          "title": "Closeby Habitable Exoplanet Survey (CHES). IV. Synergy between astrometry and direct imaging missions of the Habitable World Observatory for detecting Earth-like planets",
+          "absUrl": "https://arxiv.org/abs/2505.02818",
+          "arxivId": "2505.02818",
+          "published": "2025-05-05T17:46:03Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
+          ]
+        },
+        {
           "title": "From Tides to Currents: Unraveling the Mechanism That Powers WASP-107b's Internal Heat Flux",
           "absUrl": "https://arxiv.org/abs/2505.01581",
           "arxivId": "2505.01581",
@@ -4254,6 +4435,18 @@
           ],
           "matchedShortNames": [
             "Y.Mizuno"
+          ]
+        },
+        {
+          "title": "Closeby Habitable Exoplanet Survey (CHES). III. Retrieval of Planetary Masses in Binaries Using the N-body Model with RV and Astrometry Synergy",
+          "absUrl": "https://arxiv.org/abs/2503.17090",
+          "arxivId": "2503.17090",
+          "published": "2025-03-21T12:19:09Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
           ]
         },
         {
@@ -5403,6 +5596,23 @@
       ]
     },
     {
+      "label": "08/16/2024",
+      "papers": [
+        {
+          "title": "Closeby Habitable Exoplanet Survey (CHES). II. An Observation Strategy for the Target Stars",
+          "absUrl": "https://arxiv.org/abs/2408.06338",
+          "arxivId": "2408.06338",
+          "published": "2024-08-12T17:54:46Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
+          ]
+        }
+      ]
+    },
+    {
       "label": "08/09/2024",
       "papers": [
         {
@@ -5919,6 +6129,18 @@
           ],
           "matchedShortNames": [
             "K.Batygin"
+          ]
+        },
+        {
+          "title": "Closeby Habitable Exoplanet Survey (CHES). I. Astrometric Noise and Planetary Detection Efficiency due to Stellar Spots and Faculae",
+          "absUrl": "https://arxiv.org/abs/2404.11210",
+          "arxivId": "2404.11210",
+          "published": "2024-04-17T09:47:16Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
           ]
         }
       ]
@@ -6760,6 +6982,18 @@
           ]
         },
         {
+          "title": "PyMsOfa: A Python Package for the Standards of Fundamental Astronomy (SOFA) Service",
+          "absUrl": "https://arxiv.org/abs/2310.08673",
+          "arxivId": "2310.08673",
+          "published": "2023-10-12T19:11:41Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
+          ]
+        },
+        {
           "title": "The Not-So Dramatic Effect of Advective Flows on Gas Accretion",
           "absUrl": "https://arxiv.org/abs/2310.06013",
           "arxivId": "2310.06013",
@@ -6907,6 +7141,18 @@
           ],
           "matchedShortNames": [
             "A.Johansen"
+          ]
+        },
+        {
+          "title": "Evolution of the Planetary Obliquity: The Eccentric Kozai-Lidov Mechanism Coupled with Tide",
+          "absUrl": "https://arxiv.org/abs/2308.13923",
+          "arxivId": "2308.13923",
+          "published": "2023-08-26T17:47:42Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
           ]
         }
       ]
@@ -8109,6 +8355,23 @@
       ]
     },
     {
+      "label": "09/09/2022",
+      "papers": [
+        {
+          "title": "Extremely Inclined Orbit of S-type Planet $γ$ Cep Ab Induced by Eccentric Kozai-Lidov Mechanism",
+          "absUrl": "https://arxiv.org/abs/2209.01472",
+          "arxivId": "2209.01472",
+          "published": "2022-09-03T18:23:16Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
+          ]
+        }
+      ]
+    },
+    {
       "label": "09/02/2022",
       "papers": [
         {
@@ -8291,6 +8554,18 @@
           "matchedShortNames": [
             "K.Batygin"
           ]
+        },
+        {
+          "title": "The von Zeipel-Lidov-Kozai effect inside mean motion resonances with applications to trans-Neptunian objects",
+          "absUrl": "https://arxiv.org/abs/2207.12954",
+          "arxivId": "2207.12954",
+          "published": "2022-07-26T14:58:50Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
+          ]
         }
       ]
     },
@@ -8350,6 +8625,18 @@
     {
       "label": "07/15/2022",
       "papers": [
+        {
+          "title": "Quadrupole and octupole order resonances in non-restricted hierarchical planetary systems",
+          "absUrl": "https://arxiv.org/abs/2207.05362",
+          "arxivId": "2207.05362",
+          "published": "2022-07-12T07:54:10Z",
+          "matchedWatchAuthors": [
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "X.Huang"
+          ]
+        },
         {
           "title": "Multiwavelength Vertical Structure in the AU Mic Debris Disk: Characterizing the Collisional Cascade",
           "absUrl": "https://arxiv.org/abs/2207.05277",

@@ -326,12 +326,13 @@ async function fetchAuthor(author, cfg) {
     const url = `${API}?${params}`;
     process.stderr.write(`  ${author.name} [${authorSearchQuery(author)}] start=${start} … `);
     let res;
-    for (let attempt = 0; attempt < 6; attempt++) {
+    for (let attempt = 0; attempt < 8; attempt++) {
       res = await fetch(url, {
         headers: { "User-Agent": "youwenzhang19-arxiv-filter-weekly/1.0" },
       });
       if (res.status !== 429) break;
-      const wait = delay * (attempt + 2);
+      // arXiv export often needs tens of seconds after a burst
+      const wait = Math.min(120_000, Math.max(delay * (attempt + 2), 15_000 * (attempt + 1)));
       process.stderr.write(`429, retry in ${wait}ms … `);
       await sleep(wait);
     }
