@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-11-21T19:10:27.302Z",
+  "builtAt": "2026-11-30T14:54:30.685Z",
   "weekBoundary": "Friday 14:00 America/New_York (EDT=UTC-4 → Fri 18:00 UTC / Sat 02:00 Asia/Shanghai; EST=UTC-5 → Fri 19:00 UTC / Sat 03:00 Asia/Shanghai)",
-  "paperCount": 1573,
-  "weekCount": 765,
-  "weekRange": "02/21/1992 → 11/20/2026",
+  "paperCount": 1578,
+  "weekCount": 766,
+  "weekRange": "02/21/1992 → 11/27/2026",
   "authors": [
     {
       "name": "Dong Lai",
@@ -182,6 +182,75 @@
     }
   ],
   "weeks": [
+    {
+      "label": "11/27/2026",
+      "papers": [
+        {
+          "title": "Long-period Giant Companions to HD 361, HD 196068, and HD 203432: Joint RV and Astrometric Constraints",
+          "absUrl": "https://arxiv.org/abs/2611.35711",
+          "arxivId": "2611.35711",
+          "published": "2026-11-26T07:53:51Z",
+          "matchedWatchAuthors": [
+            "Fabo Feng"
+          ],
+          "matchedShortNames": [
+            "F.Feng"
+          ]
+        },
+        {
+          "title": "A Large Envelope Can Explain Super-Puffs",
+          "absUrl": "https://arxiv.org/abs/2611.34674",
+          "arxivId": "2611.34674",
+          "published": "2026-11-25T16:38:44Z",
+          "matchedWatchAuthors": [
+            "Dong Lai",
+            "Darius Modirrousta-Galian",
+            "Xiumin Huang"
+          ],
+          "matchedShortNames": [
+            "D.Lai",
+            "D.Modirrousta-Galian",
+            "X.Huang"
+          ]
+        },
+        {
+          "title": "Planetary Habitable Zones around Magnetized White Dwarfs",
+          "absUrl": "https://arxiv.org/abs/2611.33711",
+          "arxivId": "2611.33711",
+          "published": "2026-11-25T03:25:23Z",
+          "matchedWatchAuthors": [
+            "Cong Yu"
+          ],
+          "matchedShortNames": [
+            "C.Yu"
+          ]
+        },
+        {
+          "title": "Dawn of the Gaia Era: Revisiting Cold Jupiters Orbiting M Dwarfs with Astrometry+Doppler Data Joint Analysis",
+          "absUrl": "https://arxiv.org/abs/2611.31057",
+          "arxivId": "2611.31057",
+          "published": "2026-11-23T17:19:01Z",
+          "matchedWatchAuthors": [
+            "Fabo Feng"
+          ],
+          "matchedShortNames": [
+            "F.Feng"
+          ]
+        },
+        {
+          "title": "Hot Jupiter TOI-1333 Ab is apparently aligned with its star's spin, but misaligned with its wide binary companion",
+          "absUrl": "https://arxiv.org/abs/2611.28207",
+          "arxivId": "2611.28207",
+          "published": "2026-11-20T19:00:01Z",
+          "matchedWatchAuthors": [
+            "Juliette Becker"
+          ],
+          "matchedShortNames": [
+            "J.Becker"
+          ]
+        }
+      ]
+    },
     {
       "label": "11/20/2026",
       "papers": [
