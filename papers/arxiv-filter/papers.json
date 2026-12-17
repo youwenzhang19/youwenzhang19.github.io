@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-12-04T14:35:15.458Z",
+  "builtAt": "2026-12-17T08:06:33.254Z",
   "weekBoundary": "Friday 14:00 America/New_York (EDT=UTC-4 → Fri 18:00 UTC / Sat 02:00 Asia/Shanghai; EST=UTC-5 → Fri 19:00 UTC / Sat 03:00 Asia/Shanghai)",
-  "paperCount": 1582,
-  "weekCount": 767,
-  "weekRange": "02/21/1992 → 12/04/2026",
+  "paperCount": 1593,
+  "weekCount": 769,
+  "weekRange": "02/21/1992 → 12/18/2026",
   "authors": [
     {
       "name": "Dong Lai",
@@ -183,8 +183,126 @@
   ],
   "weeks": [
     {
+      "label": "12/18/2026",
+      "papers": [
+        {
+          "title": "Theoretical Models for Repeating Partial TDEs",
+          "absUrl": "https://arxiv.org/abs/2612.24714",
+          "arxivId": "2612.24714",
+          "published": "2026-12-15T15:44:46Z",
+          "matchedWatchAuthors": [
+            "Zhen Pan"
+          ],
+          "matchedShortNames": [
+            "Z.Pan"
+          ]
+        },
+        {
+          "title": "Wave Scattering across Sharp Stratification Transitions: I. Vertical Magnetic Fields",
+          "absUrl": "https://arxiv.org/abs/2612.24211",
+          "arxivId": "2612.24211",
+          "published": "2026-12-15T10:47:50Z",
+          "matchedWatchAuthors": [
+            "Cong Yu"
+          ],
+          "matchedShortNames": [
+            "C.Yu"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "12/11/2026",
+      "papers": [
+        {
+          "title": "The Mass Distributions and Metallicity Dependence of Sub-Neptunes and Super-Earths",
+          "absUrl": "https://arxiv.org/abs/2612.18249",
+          "arxivId": "2612.18249",
+          "published": "2026-12-11T09:53:05Z",
+          "matchedWatchAuthors": [
+            "Cong Yu"
+          ],
+          "matchedShortNames": [
+            "C.Yu"
+          ]
+        },
+        {
+          "title": "A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab",
+          "absUrl": "https://arxiv.org/abs/2612.17747",
+          "arxivId": "2612.17747",
+          "published": "2026-12-10T22:45:26Z",
+          "matchedWatchAuthors": [
+            "Konstantin Batygin"
+          ],
+          "matchedShortNames": [
+            "K.Batygin"
+          ]
+        },
+        {
+          "title": "Embers of Active Galactic Nuclei: Ubiquitous Luminous Infrared Echoes from Tidal Disruption Events with Quasiperiodic Eruptions",
+          "absUrl": "https://arxiv.org/abs/2612.16922",
+          "arxivId": "2612.16922",
+          "published": "2026-12-10T15:23:31Z",
+          "matchedWatchAuthors": [
+            "Zhen Pan"
+          ],
+          "matchedShortNames": [
+            "Z.Pan"
+          ]
+        },
+        {
+          "title": "A paucity of low-mass black holes in Gaia DR4 binaries",
+          "absUrl": "https://arxiv.org/abs/2612.15148",
+          "arxivId": "2612.15148",
+          "published": "2026-12-09T15:28:01Z",
+          "matchedWatchAuthors": [
+            "Dong Lai"
+          ],
+          "matchedShortNames": [
+            "D.Lai"
+          ]
+        },
+        {
+          "title": "Planet formation in binaries",
+          "absUrl": "https://arxiv.org/abs/2612.13281",
+          "arxivId": "2612.13281",
+          "published": "2026-12-08T14:33:03Z",
+          "matchedWatchAuthors": [
+            "Fabo Feng"
+          ],
+          "matchedShortNames": [
+            "F.Feng"
+          ]
+        },
+        {
+          "title": "The Pressure-dependent Weather on the Cold, Planetary-mass Companion, Ross 458c",
+          "absUrl": "https://arxiv.org/abs/2612.12190",
+          "arxivId": "2612.12190",
+          "published": "2026-12-07T23:07:11Z",
+          "matchedWatchAuthors": [
+            "Xianyu Tan"
+          ],
+          "matchedShortNames": [
+            "X.Tan"
+          ]
+        }
+      ]
+    },
+    {
       "label": "12/04/2026",
       "papers": [
+        {
+          "title": "Orbital Alignment Between Hot Jupiters and Their Cold Friends",
+          "absUrl": "https://arxiv.org/abs/2612.06423",
+          "arxivId": "2612.06423",
+          "published": "2026-12-03T19:01:18Z",
+          "matchedWatchAuthors": [
+            "Cristobal Petrovich"
+          ],
+          "matchedShortNames": [
+            "C.Petrovich"
+          ]
+        },
         {
           "title": "Foundations of Quantum Statistical Mechanics",
           "absUrl": "https://arxiv.org/abs/2612.02098",
@@ -207,6 +325,18 @@
           ],
           "matchedShortNames": [
             "F.Feng"
+          ]
+        },
+        {
+          "title": "Time-dependent unmagnetized wind injection into a magnetized accretion torus: GRMHD simulations",
+          "absUrl": "https://arxiv.org/abs/2612.08139",
+          "arxivId": "2612.08139",
+          "published": "2026-12-01T04:54:14Z",
+          "matchedWatchAuthors": [
+            "Yosuke Mizuno"
+          ],
+          "matchedShortNames": [
+            "Y.Mizuno"
           ]
         },
         {
@@ -1436,6 +1566,18 @@
       "label": "06/26/2026",
       "papers": [
         {
+          "title": "Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA",
+          "absUrl": "https://arxiv.org/abs/2606.28446",
+          "arxivId": "2606.28446",
+          "published": "2026-06-26T08:35:55Z",
+          "matchedWatchAuthors": [
+            "Fabo Feng"
+          ],
+          "matchedShortNames": [
+            "F.Feng"
+          ]
+        },
+        {
           "title": "Extreme Mass Ratio Inspirals in Light of Quasi-periodic Eruptions: Milli-Hertz Gravitational Wave Background",
           "absUrl": "https://arxiv.org/abs/2606.27661",
           "arxivId": "2606.27661",
@@ -1915,7 +2057,7 @@
       "label": "05/01/2026",
       "papers": [
         {
-          "title": "The tale of the 3 planets: 3D cloud feedback enhances the spectral diversity of warm Jupiters",
+          "title": "The tale of the three planets: 3D cloud feedback increases the spectral diversity of warm Jupiters",
           "absUrl": "https://arxiv.org/abs/2604.26911",
           "arxivId": "2604.26911",
           "published": "2026-04-29T17:21:49Z",
@@ -2170,7 +2312,7 @@
           ]
         },
         {
-          "title": "GJ 523b is a Massive, 170 Myr-old Mega-Earth, Likely on a Polar Orbit",
+          "title": "GJ 523b is a Massive, 220 Myr-old Mega-Earth, Likely on a Polar Orbit",
           "absUrl": "https://arxiv.org/abs/2603.24682",
           "arxivId": "2603.24682",
           "published": "2026-03-25T18:02:18Z",
