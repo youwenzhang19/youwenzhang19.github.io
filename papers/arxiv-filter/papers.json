@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-17T08:06:33.254Z",
+  "builtAt": "2026-12-18T11:41:11.106Z",
   "weekBoundary": "Friday 14:00 America/New_York (EDT=UTC-4 → Fri 18:00 UTC / Sat 02:00 Asia/Shanghai; EST=UTC-5 → Fri 19:00 UTC / Sat 03:00 Asia/Shanghai)",
-  "paperCount": 1593,
+  "paperCount": 1595,
   "weekCount": 769,
   "weekRange": "02/21/1992 → 12/18/2026",
   "authors": [
@@ -185,6 +185,30 @@
     {
       "label": "12/18/2026",
       "papers": [
+        {
+          "title": "Resonant mode excitations in subsolar-mass neutron star binaries",
+          "absUrl": "https://arxiv.org/abs/2612.28488",
+          "arxivId": "2612.28488",
+          "published": "2026-12-17T12:07:34Z",
+          "matchedWatchAuthors": [
+            "Dong Lai"
+          ],
+          "matchedShortNames": [
+            "D.Lai"
+          ]
+        },
+        {
+          "title": "\"I'm back\": The dramatic return(s) of soft X-ray flares years after an X-ray-peaks-before-optical tidal disruption event",
+          "absUrl": "https://arxiv.org/abs/2612.28271",
+          "arxivId": "2612.28271",
+          "published": "2026-12-17T09:42:24Z",
+          "matchedWatchAuthors": [
+            "Zhen Pan"
+          ],
+          "matchedShortNames": [
+            "Z.Pan"
+          ]
+        },
         {
           "title": "Theoretical Models for Repeating Partial TDEs",
           "absUrl": "https://arxiv.org/abs/2612.24714",
