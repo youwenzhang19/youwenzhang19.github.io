@@ -1,9 +1,9 @@
 {
-  "builtAt": "2026-12-25T11:45:56.373Z",
+  "builtAt": "2027-01-01T14:16:10.135Z",
   "weekBoundary": "Friday 14:00 America/New_York (EDT=UTC-4 → Fri 18:00 UTC / Sat 02:00 Asia/Shanghai; EST=UTC-5 → Fri 19:00 UTC / Sat 03:00 Asia/Shanghai)",
-  "paperCount": 1599,
-  "weekCount": 770,
-  "weekRange": "02/21/1992 → 12/25/2026",
+  "paperCount": 1602,
+  "weekCount": 771,
+  "weekRange": "02/21/1992 → 01/01/2027",
   "authors": [
     {
       "name": "Dong Lai",
@@ -182,6 +182,35 @@
     }
   ],
   "weeks": [
+    {
+      "label": "01/01/2027",
+      "papers": [
+        {
+          "title": "Producing Repeating Partial TDEs and Stellar EMRIs in Nuclear Star Clusters: Long-Term Orbital Evolution with Two-body Relaxation and Dynamical Tides",
+          "absUrl": "https://arxiv.org/abs/2612.49562",
+          "arxivId": "2612.49562",
+          "published": "2026-12-31T01:47:57Z",
+          "matchedWatchAuthors": [
+            "Dong Lai"
+          ],
+          "matchedShortNames": [
+            "D.Lai"
+          ]
+        },
+        {
+          "title": "Causal Onset of Kerr Black Hole Ringdown",
+          "absUrl": "https://arxiv.org/abs/2612.46420",
+          "arxivId": "2612.46420",
+          "published": "2026-12-29T11:25:12Z",
+          "matchedWatchAuthors": [
+            "Zhen Pan"
+          ],
+          "matchedShortNames": [
+            "Z.Pan"
+          ]
+        }
+      ]
+    },
     {
       "label": "12/25/2026",
       "papers": [
@@ -526,6 +555,18 @@
           ],
           "matchedShortNames": [
             "X.Tan"
+          ]
+        },
+        {
+          "title": "The Geometric Imprint of a Tilted Accretion Disk in Gravitational Waves",
+          "absUrl": "https://arxiv.org/abs/2611.23914",
+          "arxivId": "2611.23914",
+          "published": "2026-11-18T06:05:11Z",
+          "matchedWatchAuthors": [
+            "Yosuke Mizuno"
+          ],
+          "matchedShortNames": [
+            "Y.Mizuno"
           ]
         },
         {
